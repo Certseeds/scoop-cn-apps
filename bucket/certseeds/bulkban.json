@@ -20,8 +20,7 @@
             "64bit": {
                 "url": "https://registry.npmmirror.com/@nanoseeds/bulkban/-/bulkban-$version.tgz",
                 "hash": {
-                    "url": "https://registry.npmmirror.com/@nanoseeds/bulkban/$version",
-                    "find": "\"integrity\":\"sha512-([A-Za-z0-9+/=]+)\""
+                    "mode": "download"
                 }
             }
         }

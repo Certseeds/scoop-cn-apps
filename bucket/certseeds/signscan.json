@@ -1,22 +1,27 @@
 {
-    "version": "0.0.2",
+    "version": "0.0.3",
     "description": "a cli tool to scan the application signing cert in a folder",
     "homepage": "https://github.com/Certseeds/signscan",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Certseeds/signscan/releases/download/v0.0.2/signscan-v0.0.2-win-x64.zip",
-            "hash": "0f6ffc5443bfc2f70215e50d01597f4b0e28add625602ddd36a1134261fd3c9e"
+            "url": "https://registry.npmmirror.com/@nanoseeds/signscan/-/signscan-0.0.3.tgz",
+            "hash": "aaf1c1430e664a04d5509a75d0cc1fa55c8b0c619886762e36a0bfdb4307dc59"
         }
     },
+    "extract_dir": "package",
     "bin": "signscan.exe",
     "checkver": {
-        "github": "https://github.com/Certseeds/signscan"
+        "url": "https://registry.npmmirror.com/@nanoseeds/signscan/latest",
+        "jsonpath": "$.version"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Certseeds/signscan/releases/download/v$version/signscan-v$version-win-x64.zip"
+                "url": "https://registry.npmmirror.com/@nanoseeds/signscan/-/signscan-$version.tgz",
+                "hash": {
+                    "mode": "download"
+                }
             }
         }
     }
