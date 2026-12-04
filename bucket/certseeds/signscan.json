@@ -10,19 +10,5 @@
         }
     },
     "extract_dir": "package",
-    "bin": "signscan.exe",
-    "checkver": {
-        "url": "https://registry.npmmirror.com/@nanoseeds/signscan/latest",
-        "jsonpath": "$.version"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://registry.npmmirror.com/@nanoseeds/signscan/-/signscan-$version.tgz",
-                "hash": {
-                    "mode": "download"
-                }
-            }
-        }
-    }
+    "bin": "signscan.exe"
 }
