@@ -10,5 +10,19 @@
         }
     },
     "extract_dir": "package/dist",
-    "bin": "rootvote.exe"
+    "bin": "rootvote.exe",
+    "checkver": {
+        "url": "https://registry.npmmirror.com/@nanoseeds/rootvote/latest",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://registry.npmmirror.com/@nanoseeds/rootvote/-/rootvote-$version.tgz",
+                "hash": {
+                    "mode": "download"
+                }
+            }
+        }
+    }
 }

@@ -10,5 +10,19 @@
         }
     },
     "extract_dir": "package",
-    "bin": "bulkban.exe"
+    "bin": "bulkban.exe",
+    "checkver": {
+        "url": "https://registry.npmmirror.com/@nanoseeds/bulkban/latest",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://registry.npmmirror.com/@nanoseeds/bulkban/-/bulkban-$version.tgz",
+                "hash": {
+                    "mode": "download"
+                }
+            }
+        }
+    }
 }
