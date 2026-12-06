@@ -1,12 +1,12 @@
 {
-    "version": "0.0.2",
+    "version": "0.0.3",
     "description": "a cli tool to ban the application cert in Ur windows device",
     "homepage": "https://github.com/Certseeds/bulkban",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmmirror.com/@nanoseeds/bulkban/-/bulkban-0.0.2.tgz",
-            "hash": "9b5c4f67de8acfd91222c433ff1234a753723d1397781f69f2ef132cc2aa3d75"
+            "url": "https://registry.npmmirror.com/@nanoseeds/bulkban/-/bulkban-0.0.3.tgz",
+            "hash": "57070a9594f4e1eab19f0264d7734dcb08fd2d07ef58037678604915d831da5a"
         }
     },
     "extract_dir": "package",
